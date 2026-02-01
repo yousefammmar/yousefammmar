@@ -45,13 +45,6 @@ I enjoy building strong fundamentals in **algorithms, data structures, and clean
 
 ---
 
-## 📊 GitHub Stats
-
-![Yousef's GitHub stats](https://github-readme-stats.vercel.app/api?username=yousefammmar&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yousefammmar&layout=compact&theme=default&hide_border=true)
-
----
 
 ## 📂 Featured Work
 
