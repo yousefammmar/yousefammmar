@@ -1,0 +1,87 @@
+{
+  "username": "yousefammmar",
+  "name": "YOUSEF",
+  "role": "Software engineering student who builds full-stack web apps and tests them end to end",
+  "location": "Amman, Jordan",
+
+  "photo": {
+    "file": "photo.jpg",
+    "crop": { "left": 0.27, "top": 0.02, "size": 0.47 },
+    "background": 0.78
+  },
+
+  "about": [
+    { "message": "feat: building QA-ready Spring Boot apps with full test suites", "date": "today" },
+    { "message": "learn: software testing, CI/CD and GitHub Actions", "date": "this week" },
+    { "message": "ship: Mihmah, a student marketplace, live on Render", "date": "last month" },
+    { "message": "init: started Software Engineering at PSUT", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "C", "icon": "c" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Java", "icon": "java" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+
+  "projects": [
+    {
+      "name": "mihmah",
+      "url": "https://github.com/yousefammmar/mihmah",
+      "description": "Arabic RTL marketplace connecting Jordanian university students with small businesses for short, paid digital projects.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "Express", "PostgreSQL"]
+    },
+    {
+      "name": "gizmohub",
+      "url": "https://github.com/yousefammmar/gizmohub",
+      "description": "QA-ready e-commerce store built for a Software Quality Assurance course, with planned test cases.",
+      "language": "Java",
+      "tags": ["Spring Boot", "Vanilla JS", "QA"]
+    },
+    {
+      "name": "coffee-rush",
+      "url": "https://github.com/yousefammmar/coffee-rush",
+      "description": "Cozy pixel-art coffee shop game with unit-tested rules and a pipeline that tests, builds and deploys it.",
+      "language": "JavaScript",
+      "tags": ["Phaser 3", "Vite", "CI/CD"]
+    },
+    {
+      "name": "MindBloom",
+      "url": "https://github.com/yousefammmar/MindBloom",
+      "description": "Academic schedule planner with a calendar for lectures, assignments and exams, saved in the browser.",
+      "language": "JavaScript",
+      "tags": ["HTML", "CSS", "LocalStorage"]
+    }
+  ],
+
+  "links": [
+    { "label": "GitHub", "handle": "@yousefammmar", "url": "https://github.com/yousefammmar", "icon": "github" },
+    { "label": "LinkedIn", "handle": "in/yousef-odeh", "url": "https://www.linkedin.com/in/yousef-odeh-941257330/", "icon": "linkedin" },
+    { "label": "Codeforces", "handle": "Crazy_Cat_", "url": "https://codeforces.com/profile/Crazy_Cat_", "icon": "codeforces" },
+    { "label": "Email", "handle": "yousefamv@gmail.com", "url": "mailto:yousefamv@gmail.com", "icon": "mail" }
+  ],
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
